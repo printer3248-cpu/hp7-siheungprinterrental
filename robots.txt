@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://siheungprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:3a4f5ff49e6f02b8c39c6974ffd85f168fb987d4e4fbcda1af2d28ed520aa7e4:dh67FadfobRs5bb1vxGG+A==
